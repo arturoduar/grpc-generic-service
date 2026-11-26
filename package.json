@@ -1,0 +1,24 @@
+{
+  "name": "grpc-generic-service",
+  "version": "1.0.0",
+  "description": "A Node.js TypeScript project defining generic, type-safe gRPC service definitions, servers, and clients across all four gRPC call patterns.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/examples/demo.ts",
+    "start": "node dist/examples/demo.js",
+    "test": "node --test dist/tests/*.test.js",
+    "test:dev": "tsx --test src/tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
