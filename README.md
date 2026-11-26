@@ -1,5 +1,8 @@
 # grpc-generic-service
 
+
+-- Not tested ...
+
 A Node.js + TypeScript project for defining and invoking **generic, strongly-typed gRPC services** over `@grpc/grpc-js` across all four gRPC call patterns—without requiring `.proto` code generation.
 
 ## Features
